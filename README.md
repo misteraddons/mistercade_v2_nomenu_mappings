@@ -1,20 +1,9 @@
-# MiSTercade V2 Mappings (No Menu Combo)
+# Old address for MiSTercade maps
 
-V2 No-Menu mapping database for the [MiSTercade](https://misteraddons.com/products/mistercade).
+The maps are now in [MiSTercade](https://github.com/misteraddons/MiSTercade).
 
-This variant has the **menu combo (Down + Start) disabled** so it cannot be accidentally triggered during gameplay.
+If your MiSTer is set up with `misteraddons/mistercade_v2_nomenu_mappings`, it keeps getting every new map. You don't need to change anything.
 
-## How to Integrate into MiSTer Downloader
+For a new setup, use the [mapping installer](https://github.com/misteraddons/MiSTercade#recommended-installer).
 
-Add the following to the end of `downloader.ini` on your MiSTer SD card:
-
-```ini
-[misteraddons/mistercade_v2_nomenu_mappings]
-db_url = https://raw.githubusercontent.com/misteraddons/mistercade_v2_nomenu_mappings/db/db.json.zip
-```
-
-Then run **downloader** or **update_all**.
-
-## All Mapping Variants
-
-See the full list of mapping repositories and variants at: https://github.com/misteraddons/mistercade_mappings
+This repository only holds a copy of the finished database, in the branch `db`, and the controller file that belongs to it. Both the copy and MiSTercade are updated automatically.
